@@ -13,7 +13,9 @@ body{margin:0}
 .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
 .band{background:var(--ink);color:var(--paper);font:500 13px/1.5 'IBM Plex Mono',monospace;letter-spacing:.03em;padding:10px 0;text-align:center}
 .nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding:26px 0;border-bottom:1px solid var(--rule)}
-.logo{font:600 23px/1 'Fraunces',serif;letter-spacing:.16em;text-decoration:none}
+.logo{font:600 23px/1 'Fraunces',serif;letter-spacing:.16em;text-decoration:none;color:var(--ink)}
+.logo .lw{display:inline-block;vertical-align:middle}
+.pm{width:30px;height:30px;vertical-align:middle;margin-right:11px;margin-top:-3px}
 .logo small{display:block;font:500 12px/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em;color:var(--mute);margin-top:9px;text-transform:uppercase}
 .menu{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;font-size:16px}
 .menu a{text-decoration:none;padding:11px 0;border-bottom:2px solid transparent}
